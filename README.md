@@ -26,7 +26,7 @@ I'm a Data Engineer focused on designing scalable data models, building reliable
 ![Apache Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-00bfff?style=for-the-badge&logo=SQLite&logoColor=white)
 ![DataStack AstraDB](https://img.shields.io/badge/Astra-5C2EDE?style=for-the-badge&logo=Astra&logoColor=red)
-![Snowflake](https://img.shields.io/badge/Snowflake-#29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
 ### Infrastructure & DevOps
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
